@@ -1,0 +1,13 @@
+<resources>
+    <color name="bg">#F6F7FB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text">#1F2430</color>
+    <color name="muted">#6B7280</color>
+    <color name="primary">#2F6FD6</color>
+    <color name="primaryDark">#245BB3</color>
+    <color name="ok">#1F9D63</color>
+    <color name="danger">#D9534F</color>
+    <color name="border">#E4E7EE</color>
+    <color name="log_bg">#F2F4F8</color>
+    <color name="white">#FFFFFF</color>
+</resources>
